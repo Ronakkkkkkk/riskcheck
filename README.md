@@ -21,7 +21,6 @@ A small Python tool that checks whether an investment is worth the risk, using t
 - Break-even yearly profit: about 263,800
 - Decision: GO, but risky (worst case loses most of the investment)
 
-![output](images/output.png)
 
 ## How to run
 ```bash
